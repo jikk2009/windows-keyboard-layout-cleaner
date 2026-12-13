@@ -36,6 +36,8 @@ Windows 里「输入法/键盘布局」其实有三份数据，不同界面看�
 
 > ⚠️ 先创建还原点或至少备份。脚本会自动把相关注册表项导出到 `backup\<时间戳>\`。
 
+**下载最新版**：[Releases · v1.0.0](https://github.com/jikk2009/windows-keyboard-layout-cleaner/releases/latest)（`KeyboardLayoutCleaner.zip`），或直接克隆本仓库。
+
 ### 第一步：清注册表（管理员）
 
 ```powershell
@@ -128,4 +130,4 @@ Windows 11 25H2（26200.9974），症状：会话里始终挂着 `0x041C041C`，
 
 ## 许可
 
-随便用，改，转。出问题自负（建议先备份/建还原点）。
+MIT License，见 [LICENSE](LICENSE)。随便用、改、转；出问题自负（建议先备份/建还原点）。
