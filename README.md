@@ -40,6 +40,9 @@ Windows 里「输入法/键盘布局」其实有三份数据，不同界面看�
 
 > 想还原？双击 `2-一键卸载.cmd` 即可（清理前会自动备份注册表，备份在 `backup\<时间戳>\`）。
 
+**国内下载（夸克网盘，推荐）**：https://pan.quark.cn/s/0db6149666a0?pwd=VmUW 提取码 `VmUW`
+**GitHub 下载（备用）**：[Releases · v1.0.0](https://github.com/jikk2009/windows-keyboard-layout-cleaner/releases/latest)
+
 ## 用法（详细版）
 
 > ⚠️ 先创建还原点或至少备份。脚本会自动把相关注册表项导出到 `backup\<时间戳>\`。
